@@ -1,0 +1,9 @@
+{
+  "name": "github-profile",
+  "private": true,
+  "dependencies": {
+    "@fontsource/archivo-black": "^5.0.0",
+    "@fontsource/jetbrains-mono": "^5.0.0",
+    "devicon": "^2.16.0"
+  }
+}
